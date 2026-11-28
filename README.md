@@ -1,4 +1,4 @@
-<img src="./assets/header.svg" alt="Khalid Ansari. Full-stack engineer at WeFrame Tech in Surat, India. I build content sites and storefronts end to end, from the schema to the last hover state." width="100%">
+<img src="./assets/header.svg" alt="Khalid Ansari. Full-Stack Engineer at WeFrame Tech in Surat, India. I build content sites and storefronts, end to end." width="100%">
 
 <p align="center">
   <a href="https://khalidansari.me">Website</a>&nbsp;&nbsp;&nbsp;&nbsp;
